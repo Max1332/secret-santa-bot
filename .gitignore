@@ -1,0 +1,13 @@
+.venv/
+.env
+.env.*
+!.env.example
+data/
+*.pem
+*.key
+*.db*
+*.sqlite*
+__pycache__/
+*.log
+*.zip
+.ruff_cache/
